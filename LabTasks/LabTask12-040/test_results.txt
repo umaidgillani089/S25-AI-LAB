@@ -1,6 +1,0 @@
-valid_1: age=30, bmi=25, children=1, sex=female, smoker=no, region=northwest
-   HTTP 200 | Predicted charges: 4,462.45
-valid_2: age=45, bmi=32.5, children=2, sex=male, smoker=yes, region=southeast
-   HTTP 200 | Predicted charges: 33,637.95
-invalid: age=-5, bmi=abc, children=1, sex=male, smoker=no, region=northeast
-   HTTP 400 | Invalid input: age must be from 18 to 64.
