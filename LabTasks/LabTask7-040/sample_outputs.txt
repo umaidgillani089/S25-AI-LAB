@@ -1,0 +1,35 @@
+Query    : I forgot my portal password!
+Tokens   : ['forgot', 'portal', 'password']
+Scores   : {'Password Reset': 4}
+Service  : Password Reset
+Route    : Student -> Helpdesk -> IT Services -> Password Reset
+Response : Use 'Forgot password' on the portal, or take your student ID to IT Services.
+
+Query    : How can I pay my semester fee challan?
+Tokens   : ['pay', 'semester', 'fee', 'challan']
+Scores   : {'Fee Support': 6}
+Service  : Fee Support
+Route    : Student -> Helpdesk -> Accounts Office -> Fee Support
+Response : Take your fee challan and payment receipt to the Accounts Office.
+
+Query    : I want to register for a new course.
+Tokens   : ['register', 'new', 'course']
+Scores   : {'Course Registration': 5}
+Service  : Course Registration
+Route    : Student -> Helpdesk -> Academic Office -> Course Registration
+Response : Check prerequisites and the add/drop deadline, then contact your academic advisor.
+
+Query    : Wi-Fi is not connecting in the library
+Tokens   : ['wifi', 'not', 'connecting', 'library']
+Scores   : {'Wi-Fi Support': 4, 'Library': 3}
+Service  : Wi-Fi Support
+Route    : Student -> Helpdesk -> IT Services -> Wi-Fi Support
+Response : Forget the network and reconnect. If it still fails, give IT your device type and location.
+
+Query    : Can I bring my pet dragon to campus?
+Tokens   : ['bring', 'pet', 'dragon', 'campus']
+Scores   : {}
+Service  : Unknown (fallback)
+Route    : Student -> Helpdesk -> Front Desk
+Response : Sorry, I could not identify one service for this. Please visit the Front Desk or rephrase with more detail.
+

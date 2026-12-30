@@ -1,0 +1,29 @@
+Training rows: 1069
+Testing rows : 268
+
+TEST RESULTS
+MAE : 4177.05
+RMSE: 5956.34
+R2  : 0.8069
+
+Sample predictions
+  actual  predicted
+ 8688.86    8143.69
+ 5708.87    5737.12
+11436.74   14369.31
+38746.36   31745.51
+ 4463.21    8962.39
+
+Coefficients
+age                     248.21
+sex                    -101.54
+bmi                     318.70
+children                533.01
+smoker                23077.76
+region_northeast        472.46
+region_northwest         80.69
+region_southeast       -366.46
+region_southwest       -186.68
+
+Loaded model gives same predictions: True
+Loaded model, first test row: 8143.69
